@@ -1,6 +1,8 @@
 name: Validate gist Ontology
 
-on: [push]
+on:
+  workflow_dispatch:
+  "push":
 
 jobs:
   build:
